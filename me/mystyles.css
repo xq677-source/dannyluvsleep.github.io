@@ -1,0 +1,138 @@
+/*Stylesheet for me website*/
+
+@font-face{
+  font-family:'The Neue Black';
+  src:url(../AHomeFonts/TheNeue-Black.woff2), url(../AHomeFonts/TheNeue-Black.woff);
+}
+@font-face{
+  font-family:'Raleway Light';
+  src:url(../AHomeFonts/Raleway-Light.woff2), url(../AHomeFonts/Raleway-Light.woff);
+}
+
+body {
+  background-color: black;
+  background-image: url("images/ps2cat.png");
+  background-size: 150px 150px; /* width, height */
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+}
+
+
+h1,h2{
+  font-family: 'The Neue Black', Helvetica, sans-serif;
+  font-weight: lighter;
+  color: limegreen;
+}
+
+p,li,a{
+  font-family: 'Raleway Light', Helvetica, sans-serif;
+  font-weight: lighter;
+  color:lightgreen;
+}
+
+a:link, a:visited {
+  color: lightgreen;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: white;
+  background-color: orange;
+}
+
+a:active {
+  text-decoration: none;
+}
+
+a.heading{
+  text-decoration: none;
+  font-family: 'The Neue Black', Helvetica, sans-serif;
+  font-weight: lighter;
+  color:limegreen;
+}
+
+a.heading:hover{
+  background-color:orange;
+  color:white;
+}
+
+a.heading:active{
+  background-color:gray;
+}
+.even {
+  background-color: gray;
+}
+
+a.AHome{
+	text-decoration: underline;
+	color: orange;
+}
+
+a.AHome:hover{
+  background-color:orange;
+  color:white;
+}
+
+a.AHome:active{
+  background-color:gray;
+}
+
+p.ShortIntro{
+  font-family: 'Raleway Light', Helvetica, sans-serif;
+  font-size:1.1em;
+  line-height:1.2em;
+  color:lightgreen;
+  background-color:black;
+  width:500px;
+  padding:10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: lightgrey;
+  margin:20px 0;
+}
+
+img{
+  border:1px solid black;
+  width:360px;
+  height:auto;
+  margin:20px;
+}
+nav{
+  font-family:'Raleway Light', Helvetica, sans-serif;
+  color:lightgreen;
+  display: flex ;
+  gap: 2%;
+}
+
+main{
+  display: flex;
+  gap: 60px;
+}
+
+section1{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo-link svg {
+  width: 90px;
+  height: auto;
+  fill: limegreen;
+}
+
+.logo-link:hover svg {
+  fill: blue;
+}
+
+.logo-link:active svg {
+  fill: orange;
+}
+
+footer {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  text-align: right;
+}

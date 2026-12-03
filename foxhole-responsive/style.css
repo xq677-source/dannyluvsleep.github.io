@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+@font-face {
+    font-family: 'The Neue Black';
+    src: url('fonts/TheNeue-Black.woff2'),
+         url('fonts/TheNeue-Black.woff');
+}
+
+@font-face {
+    font-family: 'Raleway Light';
+    src: url('fonts/Raleway-Light.woff2'),
+         url('fonts/Raleway-Light.woff');
+}
+
+:root {
+  --page-bg: black;
+  --heading-color: limegreen;
+  --text-color: lightgreen;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: 'Share Tech Mono', monospace;
+    line-height: 1.6;
+}
+
+header {
+    padding: 40px 30px;
+    border-bottom: 1px solid limegreen;
+}
+
+h1,
+h2 {
+    font-family: 'The Neue Black', Helvetica, sans-serif;
+    font-weight: lighter;
+    color: var(--heading-color);
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+a:link,
+a:visited {
+    color: var(--text-color);
+    text-decoration: underline;
+}
+
+a:hover {
+    color: white;
+    background-color: orange;
+}
+
+a:active {
+    background-color: gray;
+    text-decoration: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+section {
+    padding: 25px;
+    border: 1px solid limegreen;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    text-align: right;
+    padding: 20px 30px;
+    border-top: 1px solid limegreen;
+}
+
+.logo-link {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+}
+
+.logo-link img {
+    width: 70px;
+    height: auto;
+    background-color: limegreen;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-bg: #f5f7ef;
+    --heading-color: #174d20;
+    --text-color: #263d29;
+  }
+}
+
+.grid img {
+  max-width: 100%;
+  height: auto;
+}
